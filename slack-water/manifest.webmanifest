@@ -1,0 +1,45 @@
+{
+ "name": "Slack Water",
+ "short_name": "Slack Water",
+ "description": "A waterfront shooter set in Wilmington, North Carolina.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "categories": [
+  "games"
+ ],
+ "background_color": "#0E110D",
+ "theme_color": "#0E110D",
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icons/icon-192.23270a37.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.611ee064.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-192.9a405595.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/maskable-512.9e491d82.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
